@@ -20,8 +20,6 @@ poll:
     - "C) Hibrit Mimari: İki yaklaşımın avantajlarını birleştirmek."
 ---
 
-# 1957 Sputnik Şoku ve Günümüz Açık Ağırlıklı Yapay Zeka Yarışı
-
 Ekim 1957'de Sovyetler Birliği, dünya yörüngesine ilk yapay uydu olan **Sputnik**'i fırlattığında sadece bir uzay yarışı başlatmadı; Batı dünyasında tarihin en büyük teknolojik paniklerinden birini tetikledi. O ana kadar bilimsel ve teknolojik üstünlüğü elinde tuttuğundan emin olan ABD, gökyüzünde başka bir gücün uydusunu görünce kelimenin tam anlamıyla bir **"stratejik teknolojik sürpriz"** ile sarsıldı.
 
 Bu şokun üzerinden henüz dört ay bile geçmeden, 7 Şubat 1958'de ABD Savunma Bakanlığı bünyesinde **ARPA** (bugünkü adıyla **DARPA**) kuruldu. Ajansın kuruluş misyonu tek bir cümleyle özetleniyordu: *Bir daha asla teknolojik bir sürprizle hazırlıksız yakalanmamak.*
