@@ -19,8 +19,6 @@ poll:
     - "C) Lisans Kuralları Yeniden Yazılmalı: Mevcut açık kaynak lisansları ticari yapay zeka eğitimini kapsamalı; atıf ve kâr paylaşımı olmadan ticari kullanıma izin verilmemelidir."
 ---
 
-# **İnternetin Görünmez İşçileri: 2014 Heartbleed Krizinden Yapay Zeka Devlerine Uzanan Emek Hikayesi**
-
 Tarayıcınızda bir bankanın sitesine girdiğinizde veya kredi kartınızla alışveriş yaptığınızda, adres çubuğunun hemen solunda küçük bir asma kilit simgesi görürsünüz. O küçük kilit, sizinle banka arasındaki bilgilerin başkaları tarafından okunamaması için şifrelendiğinin işaretidir. Günlük hayatımızda hiç düşünmeden güvendiğimiz bu kilit, aslında modern ekonominin görünmez temellerinden biridir.
 
 Peki, trilyonlarca dolarlık bu dijital trafiği koruyan o kilidi kimin yaptığını ve bakımını kimin üstlendiğini hiç düşündünüz mü?
